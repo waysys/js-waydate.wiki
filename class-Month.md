@@ -59,7 +59,7 @@ OCTOBER, NOVEMBER, DECEMBER]
 forall month in seq months & VDS.daysInMonths(month) = Month.daysInMonth(month)
 
 ```
-**Comparison of all 12 values for the specificaition and Javascript implementation.**
+**Comparison of all 12 values for the specification and Javascript implementation for a non-leap year.**
 |        |              |     |            |
 | ------ | ------------ | --- | ---------- |
 | Case # | month        | VDM | Javascript |
