@@ -50,8 +50,33 @@ calcDaysInMonths(currentMonth, finalMonth, year, initialDays) ==
 
 ```
 months = [JANUARY, FEBRUARY, MARCH, APRIL, MAY, JUNE, JULY, AUGUST, SEPTEMBER, 
-OCTOBER, NOVEMBER, DECEMBER]
+OCTOBER, NOVEMBER, DECEMBER] 
+
+```
+    /**
+     * daysInMonths computes total days in all the months up to 
+     * the specified months.
+     * 
+     * @param {number} month the specified month
+     * @param {number} year the year containing the month
+     * @returns {number} the number of days in year up to but not 
+     *  including the specified month.
+     */
+    static daysInMonths(month, year) {
+        let days = Math.floor((367 * month - 362)/12);
+        if ((month > this.FEBRUARY) && Year.isLeapYear(year)) {
+            days--;
+        } else if (month > this.FEBRUARY) {
+            days -= 2;
+        }
+        return days;
+    }
+```
+
+### Prove
+
 forall month in seq months & VDS.daysInMonths(month) = Month.daysInMonth(month)
+
 ```
 **Comparison of all 12 values for the specificaition and Javascript implementation.**
 |        |              |     |            |
