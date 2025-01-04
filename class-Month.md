@@ -55,6 +55,7 @@ OCTOBER, NOVEMBER, DECEMBER]
 
 ### Prove
 
+```
 forall month in seq months & VDS.daysInMonths(month) = Month.daysInMonth(month)
 
 ```
